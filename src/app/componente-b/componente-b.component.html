@@ -1,0 +1,10 @@
+<h2>Perfil de Usuario</h2>
+<p>Ejemplo de <b>two-way binding</b> con `[(ngModel)]`.</p>
+<div>
+  <label for="userName">Tu nombre:</label>
+  <input id="userName" [(ngModel)]="userName">
+</div>
+<p>El nombre actual es: <b>{{ userName }}</b></p>
+<hr>
+
+<app-componente-c [userName]="userName"></app-componente-c>
